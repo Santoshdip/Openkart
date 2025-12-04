@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T16:09:38 IST" name="Suite" finished-at="2025-10-29T16:09:38 IST" duration-ms="34">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T16:09:38 IST" name="chrometest" finished-at="2025-10-29T16:09:38 IST" duration-ms="34">
+    </test> <!-- chrometest -->
+    <test started-at="2025-10-29T16:09:38 IST" name="firefoxtest" finished-at="2025-10-29T16:09:38 IST" duration-ms="34">
+    </test> <!-- firefoxtest -->
+    <test started-at="2025-10-29T16:09:38 IST" name="edgetest" finished-at="2025-10-29T16:09:38 IST" duration-ms="31">
+    </test> <!-- edgetest -->
+  </suite> <!-- Suite -->
+</testng-results>
